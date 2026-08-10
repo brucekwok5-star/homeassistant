@@ -1,0 +1,52 @@
+# Loads default set of integrations. Do not remove.
+default_config:
+
+homeassistant:
+  name: Home
+  latitude: 22.3193
+  longitude: 114.1694
+  elevation: 0
+  unit_system: metric
+  time_zone: Asia/Hong_Kong
+  currency: HKD
+  external_url: "http://192.168.128.63:8123"
+  internal_url: "http://192.168.128.63:8123"
+
+http:
+  server_port: 8123
+
+# TTS - Google Translate (zh-tw = Traditional Chinese / Cantonese)
+tts:
+  - platform: google_translate
+    language: zh-tw
+
+# =========================================================
+# BROADLINK RM MINI - UNCOMMENT AFTER YOU BUY THE DEVICE
+# =========================================================
+# First, find your Broadlink IP: look in your router DHCP list
+# Find your Broadlink MAC address: usually on the device label
+# Learn IR codes via the Broadlink app, then fill in below
+# =========================================================
+# remote:
+#   - platform: broadlink
+#     host: 192.168.x.x
+#     mac: "xx:xx:xx:xx:xx:xx"
+#
+# switch:
+#   - platform: broadlink
+#     mac: "xx:xx:xx:xx:xx:xx"
+#     switches:
+#       - name: "AC Power"
+#         command_on: "base64:YOUR_AC_ON_CODE"
+#         command_off: "base64:YOUR_AC_OFF_CODE"
+#       - name: "Light"
+#         command_on: "base64:YOUR_LIGHT_ON_CODE"
+#         command_off: "base64:YOUR_LIGHT_OFF_CODE"
+
+# Load frontend themes from the themes folder
+frontend:
+  themes: !include_dir_merge_named themes
+
+automation: !include automations.yaml
+script: !include scripts.yaml
+scene: !include scenes.yaml

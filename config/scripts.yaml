@@ -1,0 +1,89 @@
+# Home Assistant Scripts
+# ======================
+
+# Cantonese TTS helper - say something via Google Home Mini
+cantonese_speak:
+  alias: "Cantonese TTS"
+  description: "Speak text in Cantonese via Google Home Mini"
+  fields:
+    message:
+      description: "Text to speak"
+      example: "做功課時間到喇！"
+    entity_id:
+      description: "Media player entity ID"
+      default: media_player.living_room_display
+  sequence:
+    - service: tts.google_translate_say
+      data:
+        entity_id: "{{ entity_id }}"
+        message: "{{ message }}"
+        language: "zh-yue"
+
+# Remind homework
+announce_homework:
+  alias: "提醒做功課"
+  description: "Broadcast homework reminder via Google Home Mini"
+  sequence:
+    - service: tts.google_translate_say
+      data:
+        entity_id: media_player.living_room_display
+        message: "做功課時間到喇！"
+        language: "zh-yue"
+
+# Turn on AC
+ac_on:
+  alias: "冷氣開"
+  sequence:
+    - service: switch.turn_on
+      entity_id: switch.ac_power
+
+# Turn off AC
+ac_off:
+  alias: "冷氣關"
+  sequence:
+    - service: switch.turn_off
+      entity_id: switch.ac_power
+
+# Turn on light
+light_on:
+  alias: "開燈"
+  sequence:
+    - service: switch.turn_on
+      entity_id: switch.light
+
+# Turn off light
+light_off:
+  alias: "關燈"
+  sequence:
+    - service: switch.turn_off
+      entity_id: switch.light
+
+# Goodnight - turn everything off + announce
+goodnight:
+  alias: "晚安模式"
+  sequence:
+    - service: switch.turn_off
+      entity_id: switch.ac_power
+    - service: switch.turn_off
+      entity_id: switch.light
+    - delay:
+        seconds: 1
+    - service: tts.google_translate_say
+      data:
+        entity_id: media_player.living_room_display
+        message: "晚安，明天見"
+        language: "zh-yue"
+
+# Good morning
+goodmorning:
+  alias: "早安模式"
+  sequence:
+    - service: switch.turn_on
+      entity_id: switch.light
+    - delay:
+        seconds: 1
+    - service: tts.google_translate_say
+      data:
+        entity_id: media_player.living_room_display
+        message: "早晨！新的一天開始喇"
+        language: "zh-yue"

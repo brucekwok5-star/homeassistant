@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "minor_version": 5,
+  "key": "core.device_registry",
+  "data": {
+    "devices": [
+      {
+        "area_id": null,
+        "config_entries": [
+          "7a2a28f6187c62cfac8a0c71f0c2a235"
+        ],
+        "configuration_url": null,
+        "connections": [],
+        "disabled_by": null,
+        "entry_type": "service",
+        "hw_version": null,
+        "id": "77abe67031ce439bc957b782be26cd6b",
+        "identifiers": [
+          [
+            "sun",
+            "7a2a28f6187c62cfac8a0c71f0c2a235"
+          ]
+        ],
+        "labels": [],
+        "manufacturer": null,
+        "model": null,
+        "name_by_user": null,
+        "name": "Sun",
+        "serial_number": null,
+        "sw_version": null,
+        "via_device_id": null
+      },
+      {
+        "area_id": null,
+        "config_entries": [
+          "4fcd8c33b7ce1ae7d4d6b8d849da2e24"
+        ],
+        "configuration_url": null,
+        "connections": [],
+        "disabled_by": null,
+        "entry_type": null,
+        "hw_version": null,
+        "id": "d7b3dbdfcac50337bb4cd2c5d984441a",
+        "identifiers": [
+          [
+            "cast",
+            "de92d20a9396623b15a534705a455088"
+          ]
+        ],
+        "labels": [],
+        "manufacturer": "Google Inc.",
+        "model": "Google Home Mini",
+        "name_by_user": null,
+        "name": "客廳 2",
+        "serial_number": null,
+        "sw_version": null,
+        "via_device_id": null
+      },
+      {
+        "area_id": null,
+        "config_entries": [
+          "4fcd8c33b7ce1ae7d4d6b8d849da2e24"
+        ],
+        "configuration_url": null,
+        "connections": [],
+        "disabled_by": null,
+        "entry_type": null,
+        "hw_version": null,
+        "id": "f9377b0273e5f91bc44e8a694201fcec",
+        "identifiers": [
+          [
+            "cast",
+            "81fb54563496989085d4fa98a6ab68e8"
+          ]
+        ],
+        "labels": [],
+        "manufacturer": "Google Inc.",
+        "model": "Chromecast",
+        "name_by_user": null,
+        "name": "Living room",
+        "serial_number": null,
+        "sw_version": null,
+        "via_device_id": null
+      }
+    ],
+    "deleted_devices": []
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "core.restore_state",
+  "data": [
+    {
+      "state": {"entity_id":"script.cantonese_speak","state":"off","attributes":{"last_triggered":null,"mode":"single","current":0,"friendly_name":"Cantonese TTS"},"last_changed":"2026-08-10T09:15:57.687273+00:00","last_updated":"2026-08-10T09:15:57.687273+00:00","context":{"id":"01KZNFA4VQZVZBTPEB6ACRMG1K","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-08-10T09:15:59.274277+00:00"
+    },
+    {
+      "state": {"entity_id":"script.announce_homework","state":"off","attributes":{"last_triggered":null,"mode":"single","current":0,"friendly_name":"Homework Reminder"},"last_changed":"2026-08-10T09:15:57.687314+00:00","last_updated":"2026-08-10T09:15:57.687314+00:00","context":{"id":"01KZNFA4VQ7T8NBB8HTZFN89DX","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-08-10T09:15:59.274277+00:00"
+    },
+    {
+      "state": {"entity_id":"script.ac_on","state":"off","attributes":{"last_triggered":null,"mode":"single","current":0,"friendly_name":"AC On"},"last_changed":"2026-08-10T09:15:57.687344+00:00","last_updated":"2026-08-10T09:15:57.687344+00:00","context":{"id":"01KZNFA4VQKSBGCAWVDJ8BMQTX","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-08-10T09:15:59.274277+00:00"
+    },
+    {
+      "state": {"entity_id":"script.ac_off","state":"off","attributes":{"last_triggered":null,"mode":"single","current":0,"friendly_name":"AC Off"},"last_changed":"2026-08-10T09:15:57.687372+00:00","last_updated":"2026-08-10T09:15:57.687372+00:00","context":{"id":"01KZNFA4VQZ07QJ77XHJS20Y8F","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-08-10T09:15:59.274277+00:00"
+    },
+    {
+      "state": {"entity_id":"script.light_on","state":"off","attributes":{"last_triggered":null,"mode":"single","current":0,"friendly_name":"Light On"},"last_changed":"2026-08-10T09:15:57.687398+00:00","last_updated":"2026-08-10T09:15:57.687398+00:00","context":{"id":"01KZNFA4VQMZW78A1393W9HP8G","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-08-10T09:15:59.274277+00:00"
+    },
+    {
+      "state": {"entity_id":"script.light_off","state":"off","attributes":{"last_triggered":null,"mode":"single","current":0,"friendly_name":"Light Off"},"last_changed":"2026-08-10T09:15:57.687427+00:00","last_updated":"2026-08-10T09:15:57.687427+00:00","context":{"id":"01KZNFA4VQSYNVHBJG5AQYMAG0","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-08-10T09:15:59.274277+00:00"
+    },
+    {
+      "state": {"entity_id":"script.goodnight","state":"off","attributes":{"last_triggered":null,"mode":"single","current":0,"friendly_name":"Goodnight"},"last_changed":"2026-08-10T09:15:57.687464+00:00","last_updated":"2026-08-10T09:15:57.687464+00:00","context":{"id":"01KZNFA4VQVNRJB9QGW2M36AR4","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-08-10T09:15:59.274277+00:00"
+    },
+    {
+      "state": {"entity_id":"script.goodmorning","state":"off","attributes":{"last_triggered":null,"mode":"single","current":0,"friendly_name":"Good Morning"},"last_changed":"2026-08-10T09:15:57.687507+00:00","last_updated":"2026-08-10T09:15:57.687507+00:00","context":{"id":"01KZNFA4VQX25JRZ6FXTA8PY60","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-08-10T09:15:59.274277+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.homework_reminder","state":"on","attributes":{"id":"homework_reminder","last_triggered":null,"mode":"single","current":0,"friendly_name":"Homework Reminder"},"last_changed":"2026-08-10T09:15:57.692647+00:00","last_updated":"2026-08-10T09:15:57.692647+00:00","context":{"id":"01KZNFA4VWAGNR4REKYR0MRWZ3","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-08-10T09:15:59.274277+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.night_ac_off","state":"on","attributes":{"id":"night_ac_off","last_triggered":null,"mode":"single","current":0,"friendly_name":"Night AC Off"},"last_changed":"2026-08-10T09:15:57.692698+00:00","last_updated":"2026-08-10T09:15:57.692698+00:00","context":{"id":"01KZNFA4VWTWZVQNKBPHKRD1GQ","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-08-10T09:15:59.274277+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.morning_wake_up","state":"on","attributes":{"id":"morning_routine","last_triggered":null,"mode":"single","current":0,"friendly_name":"Morning Wake Up"},"last_changed":"2026-08-10T09:15:57.692733+00:00","last_updated":"2026-08-10T09:15:57.692733+00:00","context":{"id":"01KZNFA4VWCV3M6KHFR2FA8MS7","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-08-10T09:15:59.274277+00:00"
+    }
+  ]
+}

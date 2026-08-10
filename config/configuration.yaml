@@ -1,0 +1,54 @@
+# Home Assistant Core Configuration
+# =========================================
+
+homeassistant:
+  name: Home
+  latitude: 22.3193      # Hong Kong coordinates
+  longitude: 114.1694
+  elevation: 0
+  unit_system: metric
+  time_zone: Asia/Hong_Kong
+  currency: HKD
+
+# Allow external access
+http:
+  server_port: 8123
+  use_x_forwarded_for: true
+  trusted_proxies:
+    - 127.0.0.1
+    - ::1
+
+# TTS - Google Translate (free, supports Cantonese)
+tts:
+  - platform: google_translate
+    service: google_translate_say
+    language: "zh-yue"   # Cantonese
+
+# Cast - Google Home Mini / Chromecast Audio
+cast:
+  media_player:
+    - host: 192.168.x.x   # TODO: CHANGE to your Google Home Mini IP
+
+# Broadlink RM Mini IR remote
+remote:
+  - platform: broadlink
+    host: 192.168.x.x     # TODO: CHANGE to your Broadlink IP
+    mac: 'xx:xx:xx:xx:xx:xx'
+
+# IR-controlled switches (learn codes via Broadlink app first)
+switch:
+  - platform: broadlink
+    name: "Broadlink RM Mini"
+    host: 192.168.x.x
+    timeout: 60
+    switches:
+      ac_power:
+        command_on: 'base64:YOUR_AC_ON_CODE'
+        command_off: 'base64:YOUR_AC_OFF_CODE'
+      light:
+        command_on: 'base64:YOUR_LIGHT_ON_CODE'
+        command_off: 'base64:YOUR_LIGHT_OFF_CODE'
+
+# Load automations and scripts
+automation: !include automations.yaml
+script: !include scripts.yaml

@@ -1,0 +1,21 @@
+# Home Assistant
+*.log
+*.log.*
+home-assistant*.log
+home-assistant*.log.*
+*.db
+*.db-*
+home-assistant_v2.db*
+.auth_backup_raw.json
+auth_backup.json
+auth_working.json
+secrets.yaml
+__pycache__/
+*.pyc
+venv/
+deps/
+.git/
+.DS_Store
+
+# .storage contains auth tokens and passwords - DO NOT COMMIT
+.storage/

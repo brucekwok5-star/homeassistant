@@ -1,0 +1,702 @@
+{
+  "version": 1,
+  "minor_version": 13,
+  "key": "core.entity_registry",
+  "data": {
+    "entities": [
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": {
+          "id": "homework_reminder"
+        },
+        "config_entry_id": null,
+        "device_class": null,
+        "device_id": null,
+        "disabled_by": null,
+        "entity_category": null,
+        "entity_id": "automation.homework_reminder",
+        "hidden_by": null,
+        "icon": null,
+        "id": "685ae67f83516c4e908a971e12f4b00b",
+        "has_entity_name": false,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "Homework Reminder",
+        "platform": "automation",
+        "supported_features": 0,
+        "translation_key": null,
+        "unique_id": "homework_reminder",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": {
+          "id": "night_ac_off"
+        },
+        "config_entry_id": null,
+        "device_class": null,
+        "device_id": null,
+        "disabled_by": null,
+        "entity_category": null,
+        "entity_id": "automation.night_ac_off",
+        "hidden_by": null,
+        "icon": null,
+        "id": "274e63e6b604b0922835204f4bb2c64d",
+        "has_entity_name": false,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "Night AC Off",
+        "platform": "automation",
+        "supported_features": 0,
+        "translation_key": null,
+        "unique_id": "night_ac_off",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": {
+          "id": "morning_routine"
+        },
+        "config_entry_id": null,
+        "device_class": null,
+        "device_id": null,
+        "disabled_by": null,
+        "entity_category": null,
+        "entity_id": "automation.morning_wake_up",
+        "hidden_by": null,
+        "icon": null,
+        "id": "861fabc7a4422a2d755f46031f34d75e",
+        "has_entity_name": false,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "Morning Wake Up",
+        "platform": "automation",
+        "supported_features": 0,
+        "translation_key": null,
+        "unique_id": "morning_routine",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": null,
+        "device_class": null,
+        "device_id": null,
+        "disabled_by": null,
+        "entity_category": null,
+        "entity_id": "script.cantonese_speak",
+        "hidden_by": null,
+        "icon": null,
+        "id": "efdc6bee00c80a08181126337e02a8a3",
+        "has_entity_name": false,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": true
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "Cantonese TTS",
+        "platform": "script",
+        "supported_features": 0,
+        "translation_key": null,
+        "unique_id": "cantonese_speak",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": null,
+        "device_class": null,
+        "device_id": null,
+        "disabled_by": null,
+        "entity_category": null,
+        "entity_id": "script.announce_homework",
+        "hidden_by": null,
+        "icon": null,
+        "id": "bbd7aa876817c24ad3d41ccaa1f8b967",
+        "has_entity_name": false,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": true
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "Homework Reminder",
+        "platform": "script",
+        "supported_features": 0,
+        "translation_key": null,
+        "unique_id": "announce_homework",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": null,
+        "device_class": null,
+        "device_id": null,
+        "disabled_by": null,
+        "entity_category": null,
+        "entity_id": "script.ac_on",
+        "hidden_by": null,
+        "icon": null,
+        "id": "769e4073d3a6b58d012f416e118290e4",
+        "has_entity_name": false,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": true
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "AC On",
+        "platform": "script",
+        "supported_features": 0,
+        "translation_key": null,
+        "unique_id": "ac_on",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": null,
+        "device_class": null,
+        "device_id": null,
+        "disabled_by": null,
+        "entity_category": null,
+        "entity_id": "script.ac_off",
+        "hidden_by": null,
+        "icon": null,
+        "id": "4559caa49b47a61720abbbe483e6128b",
+        "has_entity_name": false,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": true
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "AC Off",
+        "platform": "script",
+        "supported_features": 0,
+        "translation_key": null,
+        "unique_id": "ac_off",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": null,
+        "device_class": null,
+        "device_id": null,
+        "disabled_by": null,
+        "entity_category": null,
+        "entity_id": "script.light_on",
+        "hidden_by": null,
+        "icon": null,
+        "id": "a3ea491d4f34797cd0164b41c7b57af6",
+        "has_entity_name": false,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": true
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "Light On",
+        "platform": "script",
+        "supported_features": 0,
+        "translation_key": null,
+        "unique_id": "light_on",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": null,
+        "device_class": null,
+        "device_id": null,
+        "disabled_by": null,
+        "entity_category": null,
+        "entity_id": "script.light_off",
+        "hidden_by": null,
+        "icon": null,
+        "id": "590232f39fa550e0e028956ec98ba84d",
+        "has_entity_name": false,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": true
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "Light Off",
+        "platform": "script",
+        "supported_features": 0,
+        "translation_key": null,
+        "unique_id": "light_off",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": null,
+        "device_class": null,
+        "device_id": null,
+        "disabled_by": null,
+        "entity_category": null,
+        "entity_id": "script.goodnight",
+        "hidden_by": null,
+        "icon": null,
+        "id": "9fb209db9229feaf686bf3f43ac5107d",
+        "has_entity_name": false,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": true
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "Goodnight",
+        "platform": "script",
+        "supported_features": 0,
+        "translation_key": null,
+        "unique_id": "goodnight",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": null,
+        "device_class": null,
+        "device_id": null,
+        "disabled_by": null,
+        "entity_category": null,
+        "entity_id": "script.goodmorning",
+        "hidden_by": null,
+        "icon": null,
+        "id": "6a80ef3b328553d6242e38a7e585bbc2",
+        "has_entity_name": false,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": true
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "Good Morning",
+        "platform": "script",
+        "supported_features": 0,
+        "translation_key": null,
+        "unique_id": "goodmorning",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": "7a2a28f6187c62cfac8a0c71f0c2a235",
+        "device_class": null,
+        "device_id": "77abe67031ce439bc957b782be26cd6b",
+        "disabled_by": null,
+        "entity_category": "diagnostic",
+        "entity_id": "sensor.sun_next_dawn",
+        "hidden_by": null,
+        "icon": null,
+        "id": "2ef8b82486db82a86b40d34628716875",
+        "has_entity_name": true,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": "timestamp",
+        "original_icon": null,
+        "original_name": "Next dawn",
+        "platform": "sun",
+        "supported_features": 0,
+        "translation_key": "next_dawn",
+        "unique_id": "7a2a28f6187c62cfac8a0c71f0c2a235-next_dawn",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": "7a2a28f6187c62cfac8a0c71f0c2a235",
+        "device_class": null,
+        "device_id": "77abe67031ce439bc957b782be26cd6b",
+        "disabled_by": null,
+        "entity_category": "diagnostic",
+        "entity_id": "sensor.sun_next_dusk",
+        "hidden_by": null,
+        "icon": null,
+        "id": "f518a06dea84e40fa6522a24c47da123",
+        "has_entity_name": true,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": "timestamp",
+        "original_icon": null,
+        "original_name": "Next dusk",
+        "platform": "sun",
+        "supported_features": 0,
+        "translation_key": "next_dusk",
+        "unique_id": "7a2a28f6187c62cfac8a0c71f0c2a235-next_dusk",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": "7a2a28f6187c62cfac8a0c71f0c2a235",
+        "device_class": null,
+        "device_id": "77abe67031ce439bc957b782be26cd6b",
+        "disabled_by": null,
+        "entity_category": "diagnostic",
+        "entity_id": "sensor.sun_next_midnight",
+        "hidden_by": null,
+        "icon": null,
+        "id": "92d06b62f9b04c59e19a775ce4d7939e",
+        "has_entity_name": true,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": "timestamp",
+        "original_icon": null,
+        "original_name": "Next midnight",
+        "platform": "sun",
+        "supported_features": 0,
+        "translation_key": "next_midnight",
+        "unique_id": "7a2a28f6187c62cfac8a0c71f0c2a235-next_midnight",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": "7a2a28f6187c62cfac8a0c71f0c2a235",
+        "device_class": null,
+        "device_id": "77abe67031ce439bc957b782be26cd6b",
+        "disabled_by": null,
+        "entity_category": "diagnostic",
+        "entity_id": "sensor.sun_next_noon",
+        "hidden_by": null,
+        "icon": null,
+        "id": "3fe1c38ba4c53c9468cb5618779391c7",
+        "has_entity_name": true,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": "timestamp",
+        "original_icon": null,
+        "original_name": "Next noon",
+        "platform": "sun",
+        "supported_features": 0,
+        "translation_key": "next_noon",
+        "unique_id": "7a2a28f6187c62cfac8a0c71f0c2a235-next_noon",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": "7a2a28f6187c62cfac8a0c71f0c2a235",
+        "device_class": null,
+        "device_id": "77abe67031ce439bc957b782be26cd6b",
+        "disabled_by": null,
+        "entity_category": "diagnostic",
+        "entity_id": "sensor.sun_next_rising",
+        "hidden_by": null,
+        "icon": null,
+        "id": "7a908a5d11e44ebc0796625b0f240da2",
+        "has_entity_name": true,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": "timestamp",
+        "original_icon": null,
+        "original_name": "Next rising",
+        "platform": "sun",
+        "supported_features": 0,
+        "translation_key": "next_rising",
+        "unique_id": "7a2a28f6187c62cfac8a0c71f0c2a235-next_rising",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": "7a2a28f6187c62cfac8a0c71f0c2a235",
+        "device_class": null,
+        "device_id": "77abe67031ce439bc957b782be26cd6b",
+        "disabled_by": null,
+        "entity_category": "diagnostic",
+        "entity_id": "sensor.sun_next_setting",
+        "hidden_by": null,
+        "icon": null,
+        "id": "da3423cc2d953c8ccb5e9fd59aa7a7f1",
+        "has_entity_name": true,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": "timestamp",
+        "original_icon": null,
+        "original_name": "Next setting",
+        "platform": "sun",
+        "supported_features": 0,
+        "translation_key": "next_setting",
+        "unique_id": "7a2a28f6187c62cfac8a0c71f0c2a235-next_setting",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": {
+          "state_class": "measurement"
+        },
+        "config_entry_id": "7a2a28f6187c62cfac8a0c71f0c2a235",
+        "device_class": null,
+        "device_id": "77abe67031ce439bc957b782be26cd6b",
+        "disabled_by": "integration",
+        "entity_category": "diagnostic",
+        "entity_id": "sensor.sun_solar_elevation",
+        "hidden_by": null,
+        "icon": null,
+        "id": "0bdc18a3930abf1324a19db51264bb59",
+        "has_entity_name": true,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "Solar elevation",
+        "platform": "sun",
+        "supported_features": 0,
+        "translation_key": "solar_elevation",
+        "unique_id": "7a2a28f6187c62cfac8a0c71f0c2a235-solar_elevation",
+        "previous_unique_id": null,
+        "unit_of_measurement": "°"
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": {
+          "state_class": "measurement"
+        },
+        "config_entry_id": "7a2a28f6187c62cfac8a0c71f0c2a235",
+        "device_class": null,
+        "device_id": "77abe67031ce439bc957b782be26cd6b",
+        "disabled_by": "integration",
+        "entity_category": "diagnostic",
+        "entity_id": "sensor.sun_solar_azimuth",
+        "hidden_by": null,
+        "icon": null,
+        "id": "0b19d5f083a75f769559ef2c03d6007c",
+        "has_entity_name": true,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "Solar azimuth",
+        "platform": "sun",
+        "supported_features": 0,
+        "translation_key": "solar_azimuth",
+        "unique_id": "7a2a28f6187c62cfac8a0c71f0c2a235-solar_azimuth",
+        "previous_unique_id": null,
+        "unit_of_measurement": "°"
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": null,
+        "config_entry_id": "7a2a28f6187c62cfac8a0c71f0c2a235",
+        "device_class": null,
+        "device_id": "77abe67031ce439bc957b782be26cd6b",
+        "disabled_by": "integration",
+        "entity_category": "diagnostic",
+        "entity_id": "sensor.sun_solar_rising",
+        "hidden_by": null,
+        "icon": null,
+        "id": "8d8f3d5736db2118286b2842c7951603",
+        "has_entity_name": true,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": "Solar rising",
+        "platform": "sun",
+        "supported_features": 0,
+        "translation_key": "solar_rising",
+        "unique_id": "7a2a28f6187c62cfac8a0c71f0c2a235-solar_rising",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": {},
+        "config_entry_id": "4fcd8c33b7ce1ae7d4d6b8d849da2e24",
+        "device_class": null,
+        "device_id": "d7b3dbdfcac50337bb4cd2c5d984441a",
+        "disabled_by": null,
+        "entity_category": null,
+        "entity_id": "media_player.ke_ting_2",
+        "hidden_by": null,
+        "icon": null,
+        "id": "d3741bc22651fb60d1261f6301d04b8d",
+        "has_entity_name": true,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": "speaker",
+        "original_icon": null,
+        "original_name": null,
+        "platform": "cast",
+        "supported_features": 152461,
+        "translation_key": null,
+        "unique_id": "de92d20a-9396-623b-15a5-34705a455088",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      },
+      {
+        "aliases": [],
+        "area_id": null,
+        "capabilities": {},
+        "config_entry_id": "4fcd8c33b7ce1ae7d4d6b8d849da2e24",
+        "device_class": null,
+        "device_id": "f9377b0273e5f91bc44e8a694201fcec",
+        "disabled_by": null,
+        "entity_category": null,
+        "entity_id": "media_player.living_room",
+        "hidden_by": null,
+        "icon": null,
+        "id": "337cfc0cb044b426fea98f686bcccf76",
+        "has_entity_name": true,
+        "labels": [],
+        "name": null,
+        "options": {
+          "conversation": {
+            "should_expose": false
+          }
+        },
+        "original_device_class": null,
+        "original_icon": null,
+        "original_name": null,
+        "platform": "cast",
+        "supported_features": 152461,
+        "translation_key": null,
+        "unique_id": "81fb5456-3496-9890-85d4-fa98a6ab68e8",
+        "previous_unique_id": null,
+        "unit_of_measurement": null
+      }
+    ],
+    "deleted_entities": []
+  }
+}

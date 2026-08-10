@@ -1,0 +1,87 @@
+# Home Assistant Scripts
+# ======================
+
+# Cantonese TTS - speak via Google Home Mini
+cantonese_speak:
+  alias: "Cantonese TTS"
+  description: "Speak text via Google Home Mini"
+  fields:
+    message:
+      description: "Text to speak"
+      example: "做功課時間到喇！"
+    entity_id:
+      description: "Media player entity ID"
+      default: media_player.living_room_display
+  sequence:
+    - service: tts.google_translate_say
+      data:
+        entity_id: "{{ entity_id }}"
+        message: "{{ message }}"
+        language: "zh-tw"
+
+# Remind homework
+announce_homework:
+  alias: "Homework Reminder"
+  description: "Broadcast homework reminder via Google Home Mini"
+  sequence:
+    - service: tts.google_translate_say
+      data:
+        entity_id: media_player.living_room_display
+        message: "做功課時間到喇！"
+        language: "zh-tw"
+
+# AC on/off
+ac_on:
+  alias: "AC On"
+  sequence:
+    - service: switch.turn_on
+      entity_id: switch.ac_power
+
+ac_off:
+  alias: "AC Off"
+  sequence:
+    - service: switch.turn_off
+      entity_id: switch.ac_power
+
+# Light on/off
+light_on:
+  alias: "Light On"
+  sequence:
+    - service: switch.turn_on
+      entity_id: switch.light
+
+light_off:
+  alias: "Light Off"
+  sequence:
+    - service: switch.turn_off
+      entity_id: switch.light
+
+# Goodnight - everything off + announce
+goodnight:
+  alias: "Goodnight"
+  sequence:
+    - service: switch.turn_off
+      entity_id: switch.ac_power
+    - service: switch.turn_off
+      entity_id: switch.light
+    - delay:
+        seconds: 1
+    - service: tts.google_translate_say
+      data:
+        entity_id: media_player.living_room_display
+        message: "晚安，明天見"
+        language: "zh-tw"
+
+# Good morning
+goodmorning:
+  alias: "Good Morning"
+  sequence:
+    - service: switch.turn_on
+      entity_id: switch.light
+    - delay:
+        seconds: 1
+    - service: tts.google_translate_say
+      data:
+        entity_id: media_player.living_room_display
+        message: "早晨！新的一天開始喇"
+        language: "zh-tw"

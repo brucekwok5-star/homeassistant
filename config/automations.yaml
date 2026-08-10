@@ -1,0 +1,44 @@
+# Home Assistant Automations
+# ===========================
+
+# [HOMEWORK] Every day at 7pm - remind homework
+- id: 'homework_reminder'
+  alias: "做功課提醒"
+  description: "每晚 7 點提醒做功課"
+  trigger:
+    - platform: time
+      at: '19:00:00'
+  action:
+    - service: script.announce_homework
+
+# [AC AUTO-OFF] Night at 11pm - turn off AC
+- id: 'night_ac_off'
+  alias: "深夜冷氣自動關"
+  description: "晚上 11 點自動關冷氣"
+  trigger:
+    - platform: time
+      at: '23:00:00'
+  action:
+    - service: script.ac_off
+
+# [GOODNIGHT] Goodnight button / keyword → turn off everything
+- id: 'goodnight_mode'
+  alias: "晚安模式"
+  description: "說晚安 → 關燈關冷氣廣播"
+  trigger:
+    - platform: event
+      event_type: assistant_command
+      data:
+        command: "晚安"
+  action:
+    - service: script.goodnight
+
+# [MORNING] Every day at 7:30am - wake up routine
+- id: 'morning_routine'
+  alias: "早晨鬧鐘"
+  description: "早上 7:30 開燈 + 播報天氣"
+  trigger:
+    - platform: time
+      at: '07:30:00'
+  action:
+    - service: script.goodmorning

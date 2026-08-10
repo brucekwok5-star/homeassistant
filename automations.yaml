@@ -1,0 +1,32 @@
+# Home Assistant Automations
+# ===========================
+
+# [HOMEWORK] Every day at 7pm - remind homework
+- id: 'homework_reminder'
+  alias: "Homework Reminder"
+  description: "Every day at 7pm - remind homework via Google Home"
+  trigger:
+    - platform: time
+      at: '19:00:00'
+  action:
+    - service: script.announce_homework
+
+# [AC AUTO-OFF] Night at 11pm - turn off AC
+- id: 'night_ac_off'
+  alias: "Night AC Off"
+  description: "Night 11pm auto turn off AC"
+  trigger:
+    - platform: time
+      at: '23:00:00'
+  action:
+    - service: script.ac_off
+
+# [MORNING] Every day at 7:30am - wake up routine
+- id: 'morning_routine'
+  alias: "Morning Wake Up"
+  description: "Daily 7:30am wake up routine"
+  trigger:
+    - platform: time
+      at: '07:30:00'
+  action:
+    - service: script.goodmorning
